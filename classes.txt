@@ -1,5 +1,0 @@
-face
-eye
-mouth
-ear
-
