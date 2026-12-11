@@ -1,0 +1,105 @@
+{
+  "images": 402,
+  "body_boxes": 843,
+  "splits": {
+    "train": 348,
+    "val": 54
+  },
+  "split_boxes": {
+    "train": 743,
+    "val": 100
+  },
+  "negatives": [
+    "100.jpg",
+    "611.jpg",
+    "1074.jpg",
+    "1141.jpg",
+    "1363.jpg",
+    "1414.jpg",
+    "153.jpg",
+    "445.jpg",
+    "586.jpg",
+    "613.jpg",
+    "664.jpg",
+    "1260.jpg"
+  ],
+  "additional_original_images": [
+    "1039.jpg",
+    "1061.jpg",
+    "11.jpg",
+    "1115.jpg",
+    "1137.jpg",
+    "115.jpg"
+  ],
+  "changed_original_labels": {
+    "train": 33,
+    "val": 6
+  },
+  "duplicate_conflicts": [
+    {
+      "image": "1007.jpg",
+      "old_source": "batch002",
+      "selected_source": "original_rework",
+      "old_boxes": [
+        [
+          0.428721,
+          0.534568,
+          0.177715,
+          0.527438
+        ]
+      ],
+      "selected_boxes": [
+        [
+          0.430195,
+          0.525673,
+          0.158809,
+          0.464905
+        ]
+      ]
+    }
+  ],
+  "validation_related_excluded": [],
+  "archives": {
+    "batch001": {
+      "path": "{HERDVISION_ROOT}\\Featureid_model\\HerdVision_Body_Annotations\\body_training\\reviewed_batches\\batch_001\\corrected_export.zip",
+      "sha256": "a296a8fef292cdd5d848aa586b870f3a7e86563f01af95465c2bf5050a78d92a",
+      "classes": {
+        "0": "body",
+        "1": "face",
+        "2": "eye",
+        "3": "ear",
+        "4": "mouth"
+      },
+      "archive_images": 24,
+      "used_images": 24
+    },
+    "batch002": {
+      "path": "{IMPORTS}\\100 test set1.zip",
+      "sha256": "b1f3729c7066f04d93b050ec086f54b79aa68f5a362b9fb17c0a79ef07310d40",
+      "classes": {
+        "0": "body",
+        "1": "face",
+        "2": "eye",
+        "3": "ear",
+        "4": "mouth"
+      },
+      "archive_images": 100,
+      "used_images": 100
+    },
+    "original_rework": {
+      "path": "{IMPORTS}\\Original training rework.zip",
+      "sha256": "68f316069f81ec21809bdd393af54df3a92d9e0b13e1c1f56c91c32d16ac4c0b",
+      "classes": {
+        "0": "body",
+        "1": "face",
+        "2": "eye",
+        "3": "ear",
+        "4": "mouth"
+      },
+      "archive_images": 1680,
+      "used_images": 279
+    }
+  },
+  "note": "Only known reviewed original images, positive extra reworked annotations, and fully reviewed batches are included. Unlabeled extra images are unknown, not negatives. Original validation membership retained, annotations corrected. Earlier validation metrics are not directly comparable; reevaluate body_v1 on corrected validation.",
+  "remaining_unreviewed": 1278
+}

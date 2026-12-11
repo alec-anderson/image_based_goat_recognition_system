@@ -1,0 +1,2 @@
+ultralytics==8.4.215
+# Install a suitable matched torch/torchvision pair first; see README.

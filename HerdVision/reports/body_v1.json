@@ -1,0 +1,21 @@
+{
+  "best_weights": "{HERDVISION_ROOT}\\Featureid_model\\HerdVision_Body_Annotations\\body_training\\runs\\body_v1\\weights\\best.pt",
+  "class_names": {
+    "0": "body"
+  },
+  "validation_images": 54,
+  "validation_metrics": {
+    "metrics/precision(B)": 0.7476355620590294,
+    "metrics/recall(B)": 0.528004946779845,
+    "metrics/mAP50(B)": 0.6187441354052523,
+    "metrics/mAP50-95(B)": 0.3295450086619456,
+    "fitness": 0.3295450086619456
+  },
+  "validation_preview": "{HERDVISION_ROOT}\\Featureid_model\\HerdVision_Body_Annotations\\body_training\\runs\\body_v1\\validation_preview",
+  "note": "Small development split, used for model selection; not independent production accuracy. Model localizes bodies, not individual goat identities.",
+  "suggestions": {
+    "images": 24,
+    "proposed_boxes": 27,
+    "folder": "{HERDVISION_ROOT}\\Featureid_model\\HerdVision_Body_Annotations\\body_training\\runs\\body_v1\\proposal_preview"
+  }
+}

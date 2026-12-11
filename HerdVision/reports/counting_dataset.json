@@ -1,0 +1,728 @@
+{
+  "dataset_root": "{HERDVISION_ROOT}\\Counting_Model",
+  "splits": {
+    "train": {
+      "images": 4905,
+      "labels": 4905,
+      "boxes": 28099,
+      "classes": {
+        "0.0": 28099
+      },
+      "image_bytes": 7509454711,
+      "extensions": {
+        ".jpg": 4786,
+        ".png": 119
+      },
+      "missing_labels": [],
+      "orphan_labels": [],
+      "empty_labels": [],
+      "invalid_rows": [],
+      "out_of_image_boxes": [
+        {
+          "label": "Phantom3@HightAltitude2017@1004171050g1.18.txt",
+          "line": 4,
+          "values": [
+            0.0,
+            0.9825,
+            0.8013333333333333,
+            0.037,
+            0.02666666666666667
+          ]
+        },
+        {
+          "label": "Phantom3@HightAltitude2017@1004171515g2.8.txt",
+          "line": 1,
+          "values": [
+            0.0,
+            0.465,
+            0.982,
+            0.022,
+            0.03866666666666667
+          ]
+        },
+        {
+          "label": "Phantom3@HightAltitude2017@1004171640g1.6.txt",
+          "line": 1,
+          "values": [
+            0.0,
+            0.1015,
+            0.9926666666666667,
+            0.017,
+            0.017333333333333333
+          ]
+        },
+        {
+          "label": "Tracking@2022@02@0_2022-04-11-18-41-34@00008805.txt",
+          "line": 1,
+          "values": [
+            0.0,
+            0.5929783950617284,
+            0.9513888888888888,
+            0.2345679012345679,
+            0.09825102880658436
+          ]
+        },
+        {
+          "label": "Tracking@2023@23-02-2023@16_28-04-22_06-37-29@00000001.txt",
+          "line": 1,
+          "values": [
+            0.0,
+            0.005979938271604938,
+            0.19393004115226337,
+            0.01273148148148148,
+            0.04218106995884774
+          ]
+        }
+      ],
+      "duplicate_rows": [],
+      "duplicate_image_stems": 0
+    },
+    "valid": {
+      "images": 616,
+      "labels": 616,
+      "boxes": 3591,
+      "classes": {
+        "0.0": 3591
+      },
+      "image_bytes": 954201852,
+      "extensions": {
+        ".jpg": 601,
+        ".png": 15
+      },
+      "missing_labels": [],
+      "orphan_labels": [],
+      "empty_labels": [],
+      "invalid_rows": [],
+      "out_of_image_boxes": [],
+      "duplicate_rows": [],
+      "duplicate_image_stems": 0
+    },
+    "test": {
+      "images": 636,
+      "labels": 636,
+      "boxes": 3630,
+      "classes": {
+        "0.0": 3630
+      },
+      "image_bytes": 1003944106,
+      "extensions": {
+        ".jpg": 620,
+        ".png": 16
+      },
+      "missing_labels": [],
+      "orphan_labels": [],
+      "empty_labels": [],
+      "invalid_rows": [],
+      "out_of_image_boxes": [],
+      "duplicate_rows": [],
+      "duplicate_image_stems": 0
+    }
+  },
+  "matching_names_across_splits": {},
+  "exact_duplicate_groups": [
+    {
+      "sha256": "01b2f6b19963810c1a6ec5550f4efc48e0934205eff7cf23892aff55f166a6a1",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@6_18.jpg",
+        "valid/images/TimelapsCamera@2022-CabrisCouleur@cam3_D_6_2.jpg"
+      ],
+      "cross_split": true,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "e9cc77fe9677a465fdcb6f334e492558965af25afa86744a5971b474d930698a",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@1_1.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@V_1_19.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "cafc95086ce9db8defd55fd0e03a1b97ca8298f33a44f8f077ca82a71dd6b13d",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@3_15.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@3_50.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "5ab4a35b6ade9a82b96c7f7b86cd6bbfda46f12d1044cba2db3506b3b4db5351",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@B_0_1.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam1_B_0_3.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "d2bc18e4d979bd9fc91d1c505276521dcf24971434eb7f7f56146ad58afeb8bc",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@B_2_10.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@V_2_2.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "e4b26c321ce119801ac2b41b0fd63686dab368ca58e51183d9fd775b7960ac31",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@B_2_40.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam3_D_2_10.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "ab36a2e3af5c680120bfccb00a5f69c2bab62a354d7bd2378fba4243d6351fd7",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@B_3_26.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam3_C_3_2.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "5a0be7fc800e292eba5236309ccebf8c67ab8f29699c01ec271c5a083577a2e0",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@B_3_32.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam3_C_3_12.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "d5453ffcbf0fb16b40a38e5e20605e6e469322928fc7079a114e2754daa2a08d",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@B_3_34.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam3_C_3_3.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "3e0e6e61d825719cc2b7942a0f4abad6ea6946ca540a2dd25e09cb4745fe4c02",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@B_3_36.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@V_3_43.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "aa2bd4d0e6490ab76293ba604d21b12c72cc52f59d884a2cd4d4c9610cdc774d",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@B_3_37.jpg",
+        "valid/images/TimelapsCamera@2022-CabrisCouleur@cam3_D_3_5.jpg"
+      ],
+      "cross_split": true,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "6204a6691e70b7a3638636512083920d647ffdc643e8bb83a741866820b9e2ea",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@B_3_45.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam3_C_3_10.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "107b29fe844201c10839c010ba7c90ceb8d5bb247886a8e832e0d1dbc66b661a",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@B_4_15.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@V_4_3.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "11c8bd84684a5ee24dfd558c5b867964e8b308957fcc60d760f79be3ada4520c",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@B_4_37.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@V_4_30.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "cfbc7c0a67ac4762323fd549576844e0342fd02fe93a0924f9497cf64fc1d371",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam1_A_4_16.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam1_B_4_11.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "773855603c1b962937ed0caaf0345c67f23c8d258c22a1d84d80b1ce80f58945",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam1_B_3_20.jpg",
+        "valid/images/TimelapsCamera@2022-CabrisCouleur@cam1_B_3_17.jpg"
+      ],
+      "cross_split": true,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "7316e700bd232817abe7b0c62bb664b768871ecfa21818d5072410727bdee4e2",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_A_1_16.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_B_1_5_9340107.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "b0f22fb767d70ad64b9f7f15db9027cb2ec681b38bb19e9e221eb4bc5863efac",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_A_1_44.jpg",
+        "valid/images/TimelapsCamera@2022-CabrisCouleur@cam21_B_1_11_2629713.jpg"
+      ],
+      "cross_split": true,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "72c4ce96f219b494393249f8c7b821c13814d38a6ab8bf5b862236420421b761",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_A_5_16.jpg",
+        "valid/images/TimelapsCamera@2022-CabrisCouleur@cam21_B_5_32_2428496.jpg"
+      ],
+      "cross_split": true,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "d7e0dedbb0933b93369fe27eb97d8984d53133bf9a19e2eb9905614d9a7f1d82",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_A_6_27.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_B_6_18_4045800.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "67fb652862ce7054e7b6301d3e98e90a6cf6077142cbd746da68339c27888d3d",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_B_0_31_5472156.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_B_0_8_6557407.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "37b9c7ddf1bf7cc78c350feb6dcaea546ebfd35c1e5cbe518aca8ce0cbcc6b57",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_B_4_13_3014550.jpg",
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_B_4_31_7302488.jpg"
+      ],
+      "cross_split": false,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "7792f30910829a9db5cfdbc2ede3f8e181db9d33badcb3926f4e01e592eb673d",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@cam3_C_1_10.jpg",
+        "test/images/TimelapsCamera@2022-CabrisCouleur@1_32.jpg"
+      ],
+      "cross_split": true,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "6b97b28b087e100a906ab75761779f56e201b31bc106cd75674f17ac76ee840e",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@V_3_38.jpg",
+        "test/images/TimelapsCamera@2022-CabrisCouleur@V_3_10.jpg"
+      ],
+      "cross_split": true,
+      "identical_label_text": false
+    },
+    {
+      "sha256": "5e0614711501c68f4fa58d6bb01067da058a3b28c1e1ece063911cca427173ec",
+      "images": [
+        "train/images/TimelapsCamera@2022-CabrisCouleur@V_6_30.jpg",
+        "test/images/TimelapsCamera@2022-CabrisCouleur@6_40.jpg"
+      ],
+      "cross_split": true,
+      "identical_label_text": false
+    }
+  ],
+  "recommended_train_exclusions": [
+    "train/images/TimelapsCamera@2022-CabrisCouleur@3_50.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@6_18.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@B_3_37.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@V_1_19.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@V_2_2.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@V_3_38.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@V_3_43.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@V_4_3.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@V_4_30.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@V_6_30.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam1_B_0_3.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam1_B_3_20.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam1_B_4_11.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_A_1_44.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_A_5_16.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_B_0_8_6557407.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_B_1_5_9340107.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_B_4_31_7302488.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam21_B_6_18_4045800.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam3_C_1_10.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam3_C_3_10.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam3_C_3_12.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam3_C_3_2.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam3_C_3_3.jpg",
+    "train/images/TimelapsCamera@2022-CabrisCouleur@cam3_D_2_10.jpg"
+  ],
+  "image_verification": {
+    "performed": true,
+    "method": "Pillow Image.verify (not full pixel decode)",
+    "unreadable_images": [],
+    "dimensions": {
+      "4608x3456": 238,
+      "3456x4608": 40,
+      "3264x2448": 9,
+      "1600x1200": 10,
+      "4032x3024": 6,
+      "1280x720": 2589,
+      "1920x1080": 150,
+      "1000x750": 683,
+      "750x1000": 13,
+      "1280x700": 19,
+      "2592x1944": 2400
+    }
+  },
+  "duplicate_hash_scan": {
+    "candidate_files": 105,
+    "candidate_bytes": 36324948,
+    "algorithm": "sha256"
+  },
+  "filename_source_groups": {
+    "Crosscall@20200417": {
+      "train": 16,
+      "valid": 2,
+      "test": 2
+    },
+    "Crosscall@20221219": {
+      "train": 39,
+      "valid": 5,
+      "test": 5
+    },
+    "Crosscall@20230113": {
+      "train": 12,
+      "valid": 1,
+      "test": 2
+    },
+    "Crosscall@20230131": {
+      "train": 16,
+      "valid": 2,
+      "test": 2
+    },
+    "Crosscall@20230203": {
+      "train": 13,
+      "valid": 2,
+      "test": 2
+    },
+    "Crosscall@20230206": {
+      "train": 14,
+      "valid": 2,
+      "test": 2
+    },
+    "Crosscall@20230207": {
+      "train": 35,
+      "valid": 4,
+      "test": 5
+    },
+    "Crosscall@20230213": {
+      "train": 17,
+      "valid": 2,
+      "test": 3
+    },
+    "Crosscall@20230214": {
+      "train": 44,
+      "valid": 5,
+      "test": 6
+    },
+    "Crosscall@20230215": {
+      "train": 24,
+      "valid": 3,
+      "test": 3
+    },
+    "External@Luzignan": {
+      "train": 10,
+      "valid": 1,
+      "test": 2
+    },
+    "External@Masoomeh-1": {
+      "train": 120,
+      "valid": 15,
+      "test": 15
+    },
+    "External@Masoomeh-p2": {
+      "train": 35,
+      "valid": 4,
+      "test": 5
+    },
+    "External@Masoomeh-p3": {
+      "train": 35,
+      "valid": 4,
+      "test": 5
+    },
+    "External@Masoomeh-p4": {
+      "train": 35,
+      "valid": 4,
+      "test": 5
+    },
+    "Phantom3@651": {
+      "train": 56,
+      "valid": 7,
+      "test": 8
+    },
+    "Phantom3@657": {
+      "train": 63,
+      "valid": 8,
+      "test": 8
+    },
+    "Phantom3@HightAltitude2017": {
+      "train": 556,
+      "valid": 70,
+      "test": 70
+    },
+    "TimelapsCamera@2017-Moutons1": {
+      "train": 13,
+      "valid": 2,
+      "test": 2
+    },
+    "TimelapsCamera@2018-Chevres2": {
+      "train": 23,
+      "valid": 3,
+      "test": 3
+    },
+    "TimelapsCamera@2018-Moutons2": {
+      "train": 88,
+      "valid": 11,
+      "test": 11
+    },
+    "TimelapsCamera@2019-Chevres3": {
+      "train": 25,
+      "valid": 3,
+      "test": 4
+    },
+    "TimelapsCamera@2019-TimeLapse": {
+      "train": 1120,
+      "valid": 140,
+      "test": 140
+    },
+    "TimelapsCamera@2022-CabrisCouleur": {
+      "train": 590,
+      "valid": 74,
+      "test": 74
+    },
+    "Tracking@2022@02@0_2022-04-11-18-41-34": {
+      "train": 77,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@03@1_20-04-22_08-02-21": {
+      "train": 77,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@03@2_20-04-22_08-02-22": {
+      "train": 79,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@03@3_20-04-22_08-32-22": {
+      "train": 79,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@03@4_20-04-22_09-02-22": {
+      "train": 78,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@03@5_20-04-22_09-32-22": {
+      "train": 78,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@03@6_20-04-22_10-02-22": {
+      "train": 78,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@03@7_20-04-22_10-32-22": {
+      "train": 78,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@04@16_26-04-22_08-17-15-cut": {
+      "train": 78,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@04@24_26-04-22_12-17-16-cut": {
+      "train": 79,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@05@0_27-04-22_05-32-44-cut": {
+      "train": 78,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@05@4_27-04-22_04-41-56-cut": {
+      "train": 78,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@06@0_27-04-22_06-35-15": {
+      "train": 78,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@06@11_27-04-22_09-13-51-cut": {
+      "train": 78,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@06@14_27-04-22_10-43-51-cut": {
+      "train": 79,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@06@1_27-04-22_07-05-15-cut": {
+      "train": 77,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2022@06@5_27-04-22_07-36-35-cut": {
+      "train": 77,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2023@14-03-2023@2_29-04-22_05-19-47": {
+      "train": 20,
+      "valid": 3,
+      "test": 3
+    },
+    "Tracking@2023@14-03-2023@2_29-04-22_05-19-47-2": {
+      "train": 20,
+      "valid": 2,
+      "test": 3
+    },
+    "Tracking@2023@14-03-2023@3_29-04-22_05-49-47": {
+      "train": 4,
+      "test": 1
+    },
+    "Tracking@2023@14-03-2023@4_29-04-22_06-19-47": {
+      "train": 42,
+      "valid": 5,
+      "test": 6
+    },
+    "Tracking@2023@14-03-2023@5_29-04-22_06-49-47": {
+      "train": 1,
+      "test": 1
+    },
+    "Tracking@2023@14-03-2023@6_29-04-22_07-19-47": {
+      "train": 20,
+      "valid": 3,
+      "test": 3
+    },
+    "Tracking@2023@14-03-2023@7_29-04-22_07-49-47": {
+      "train": 7,
+      "valid": 1,
+      "test": 1
+    },
+    "Tracking@2023@16-03-2023@16-03-2023-3_29-04-22_16-52-56": {
+      "train": 12,
+      "valid": 1,
+      "test": 2
+    },
+    "Tracking@2023@16-03-2023@16-03-2023-4_29-04-22_17-22-56": {
+      "train": 8,
+      "valid": 1,
+      "test": 1
+    },
+    "Tracking@2023@16-03-2023@16-03-2023-6_29-04-22_18-22-56": {
+      "train": 4,
+      "test": 1
+    },
+    "Tracking@2023@17-02-2023@1_27-04-22_17-33-32": {
+      "train": 64,
+      "valid": 8,
+      "test": 9
+    },
+    "Tracking@2023@17-02-2023@2_27-04-22_18-03-32": {
+      "train": 44,
+      "valid": 5,
+      "test": 6
+    },
+    "Tracking@2023@17-03-2023@17-03-2023_0_29-04-22_21-28-56": {
+      "train": 12,
+      "valid": 1,
+      "test": 2
+    },
+    "Tracking@2023@17-03-2023@17-03-2023_7_30-04-22_00-58-56": {
+      "train": 6,
+      "valid": 1,
+      "test": 1
+    },
+    "Tracking@2023@23-02-2023@15_28-04-22_06-07-29": {
+      "train": 68,
+      "valid": 9,
+      "test": 9
+    },
+    "Tracking@2023@23-02-2023@16_28-04-22_06-37-29": {
+      "train": 77,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2023@23-02-2023@9_28-04-22_03-07-29": {
+      "train": 77,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2023@24-02-2023@12_29-04-22_04-32-31": {
+      "train": 76,
+      "valid": 10,
+      "test": 10
+    },
+    "Tracking@2023@24-03-2023@24-03-2023-3_01-05-22_01-21-35": {
+      "train": 12,
+      "valid": 1,
+      "test": 2
+    },
+    "Tracking@2023@24-03-2023@24-03-2023-6_01-05-22_02-51-35": {
+      "train": 6,
+      "valid": 1,
+      "test": 1
+    }
+  },
+  "shared_filename_source_group_count": 61,
+  "notes": [
+    "Audit checks image filenames and sizes, label syntax/ranges, and exact file duplicates. Optional Pillow verification does not fully decode pixels.",
+    "Source groups use the filename prefix before the final @. Shared groups suggest related frames/sessions across splits; visual similarity was not quantified.",
+    "Recommended training exclusions retain held-out images and one copy of train-only duplicates. No dataset files were modified."
+  ],
+  "effective_splits": {
+    "train": {
+      "images": 4880,
+      "boxes": 28011
+    },
+    "valid": {
+      "images": 616,
+      "boxes": 3591
+    },
+    "test": {
+      "images": 636,
+      "boxes": 3630
+    }
+  },
+  "warnings": [
+    "Found 25 exact duplicate image groups (8 across splits); exclude 25 training images using the generated manifest.",
+    "5 boxes extend slightly beyond image boundaries; original labels are preserved.",
+    "61 filename source groups occur in multiple splits. Related frames/sessions may produce optimistic evaluation metrics; exact deduplication does not address visual similarity."
+  ]
+}

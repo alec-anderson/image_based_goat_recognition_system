@@ -1,0 +1,18 @@
+{
+  "goat_count_best.pt": {
+    "bytes": 19210970,
+    "sha256": "d063e2d4ea545d55f4993baa0cc03bb4561e1106cd71f4447dbbef1550d43a1a"
+  },
+  "body_v1_best.pt": {
+    "bytes": 19157978,
+    "sha256": "eefbb4ec9ccecb13a8272d9162bbda3f838c538991d8c7a3c062a5a426325e0e"
+  },
+  "body_v2_best.pt": {
+    "bytes": 19159130,
+    "sha256": "bafa548f80229cc722456795d23a82cce0cfd620a315df9a61f398ed48211d01"
+  },
+  "face_yolov4_best.weights": {
+    "bytes": 256080600,
+    "sha256": "16bfe08c28092972570d31593f7b6b853c69b4fd5269a558c210302a07412ba3"
+  }
+}

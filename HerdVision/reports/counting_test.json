@@ -1,0 +1,34 @@
+{
+  "best_weights": "{HERDVISION_ROOT}\\Counting_Model\\training\\runs\\goat_count_scratch\\weights\\best.pt",
+  "split": "test",
+  "metrics": {
+    "metrics/precision(B)": 0.9479669672849778,
+    "metrics/recall(B)": 0.8732863852003271,
+    "metrics/mAP50(B)": 0.9232646134313621,
+    "metrics/mAP50-95(B)": 0.6296093624195128,
+    "fitness": 0.6296093624195128
+  },
+  "evaluation_dir": "{HERDVISION_ROOT}\\Counting_Model\\training\\runs\\goat_count_scratch\\test",
+  "speed_ms_per_image": {
+    "preprocess": 1.9000449678025928,
+    "inference": 7.4708992126617435,
+    "loss": 0.002264779364198165,
+    "postprocess": 1.1902161957710724
+  },
+  "count_metrics": {
+    "images": 636,
+    "mean_absolute_error": 0.5943396226415094,
+    "root_mean_squared_error": 1.2514142942483344,
+    "mean_bias": 0.05660377358490566,
+    "exact_count_accuracy": 0.6320754716981132,
+    "total_ground_truth_instances": 3630,
+    "total_predicted_instances": 3666,
+    "confidence_threshold": 0.25,
+    "nms_iou_threshold": 0.7,
+    "max_detections_per_image": 300,
+    "image_size": 640,
+    "per_image_csv": "{HERDVISION_ROOT}\\Counting_Model\\training\\runs\\goat_count_scratch\\count_test\\test_counts.csv",
+    "images_dir": "{HERDVISION_ROOT}\\Counting_Model\\test\\images",
+    "note": "Per-image visible goat counts; confidence threshold was fixed before test evaluation."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "best_weights": "{HERDVISION_ROOT}\\Featureid_model\\HerdVision_Body_Annotations\\body_training\\runs\\body_v2\\weights\\best.pt",
+  "data": "{HERDVISION_ROOT}\\Featureid_model\\HerdVision_Body_Annotations\\body_training\\prepared_v3\\data.yaml",
+  "completed_epochs": 43,
+  "validation_images": 54,
+  "validation_metrics": {
+    "metrics/precision(B)": 0.7176507256049766,
+    "metrics/recall(B)": 0.61,
+    "metrics/mAP50(B)": 0.668590770138933,
+    "metrics/mAP50-95(B)": 0.3653120314013452,
+    "fitness": 0.3653120314013452
+  },
+  "body_v1_corrected_validation_metrics": {
+    "metrics/precision(B)": 0.7570825845501048,
+    "metrics/recall(B)": 0.55,
+    "metrics/mAP50(B)": 0.6258299729811116,
+    "metrics/mAP50-95(B)": 0.33650324622881234,
+    "fitness": 0.33650324622881234
+  },
+  "metric_differences": {
+    "metrics/precision(B)": -0.03943185894512824,
+    "metrics/recall(B)": 0.05999999999999994,
+    "metrics/mAP50(B)": 0.04276079715782133,
+    "metrics/mAP50-95(B)": 0.02880878517253288,
+    "fitness": 0.02880878517253288
+  },
+  "validation_preview": "{HERDVISION_ROOT}\\Featureid_model\\HerdVision_Body_Annotations\\body_training\\runs\\body_v2\\validation_preview",
+  "preview_confidence": 0.35,
+  "preview_nms_iou": 0.6,
+  "dataset_images": 402,
+  "dataset_splits": {
+    "train": 348,
+    "val": 54
+  },
+  "note": "Both models evaluated on the same 54 held-out images with corrected annotations. Small development split used for model selection; not independent production accuracy. Body location only, not goat identity."
+}

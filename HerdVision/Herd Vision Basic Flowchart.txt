@@ -1,0 +1,16 @@
+flowchart LR
+
+    A["Goat Herd<br/>Environment"]
+    B["Camera System<br/>Capture Images & Video"]
+    C["Computer Vision & AI<br/>Detect and Identify Individual Goats"]
+    D["Herd Monitoring System<br/>Observe Goat Presence Over Time"]
+    E["Producer Information<br/>Status & Alerts"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+
+    F["Real-World Conditions<br/>Lighting • Distance • Pose"]
+    F -.-> B
+    F -.-> C

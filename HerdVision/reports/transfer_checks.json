@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "counting_tests_passed": 3,
+  "dataset_restore_tests_passed": 3,
+  "cli_help_checks_passed": 12,
+  "powershell_parse_checks_passed": 5,
+  "body_dataset_images_restored": 402,
+  "body_validation_images": 54,
+  "counting_prediction_smoke_images": 2,
+  "body_prediction_and_cvat_smoke_images": 2,
+  "face_prediction_smoke_passed": true,
+  "model_sha256_verification_passed": true,
+  "counting_body_environment": {
+    "python": "3.14.2",
+    "torch": "2.10.0+cu128",
+    "ultralytics": "8.4.215"
+  },
+  "face_environment": {
+    "opencv_python": "4.10.0.84",
+    "numpy": "2.4.0"
+  },
+  "note": "No new training was run. ResNet18 prototype syntax/CLI checked only; no accuracy claim. Full source image datasets remain external."
+}
